@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon 7 Hair Studio | Mount Gambier's Premier Hair Experience</title>
+<meta name="description" content="Salon 7 Hair Studio – Mount Gambier's most luxurious hair salon. Expert colouring, styling & treatments. Book your transformation today. Rated 4.7★ by 24+ happy clients.">
+<meta name="keywords" content="hair salon Mount Gambier, hair colour, hair styling, Salon 7, hairdresser Mount Gambier SA">
+<meta property="og:title" content="Salon 7 Hair Studio | Mount Gambier">
+<meta property="og:description" content="Where every strand tells your story. Premium hair services in Mount Gambier, SA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Jost:wght@200;300;400;500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ivory:     #FAF7F2;
+  --cream:     #F4EFE6;
+  --parchment: #EDE4D4;
+  --warm:      #E5D8C0;
+  --gold:      #B8934A;
+  --gold2:     #D4AA6A;
+  --gold-pale: #F0E4C8;
+  --rosegold:  #C8956A;
+  --blush:     #EED5C8;
+  --sage:      #9DAF8E;
+  --charcoal:  #2C2822;
+  --brown:     #5C4A32;
+  --muted:     #9A8B78;
+  --soft:      #B8A898;
+  --white:     #FFFFFF;
+  --shadow:    rgba(90,60,20,0.10);
+  --shadow2:   rgba(90,60,20,0.18);
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{
+  font-family:'Jost',sans-serif;
+  background:var(--ivory);
+  color:var(--charcoal);
+  overflow-x:hidden;
+  cursor:none;
+}
+
+/* ── CURSOR ── */
+#cur{width:8px;height:8px;background:var(--gold);border-radius:50%;position:fixed;top:0;left:0;z-index:99999;pointer-events:none;transform:translate(-50%,-50%);transition:background .2s,transform .15s;}
+#curR{width:32px;height:32px;border:1.5px solid var(--gold);border-radius:50%;position:fixed;top:0;left:0;z-index:99998;pointer-events:none;transform:translate(-50%,-50%);transition:all .18s ease;opacity:.5;}
+#cur.hov{transform:translate(-50%,-50%) scale(2.8);background:var(--rosegold);}
+#curR.hov{transform:translate(-50%,-50%) scale(1.6);border-color:var(--rosegold);opacity:.2;}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  padding:28px 72px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:all .5s ease;
+}
+nav.scrolled{
+  background:rgba(250,247,242,0.96);
+  backdrop-filter:blur(24px);
+  padding:16px 72px;
+  box-shadow:0 1px 40px var(--shadow);
+  border-bottom:1px solid rgba(184,147,74,0.12);
+}
+.nav-logo{
+  font-family:'Cinzel',serif;font-size:22px;letter-spacing:8px;
+  color:var(--charcoal);text-decoration:none;text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;
+}
+.nav-logo em{
+  font-family:'Playfair Display',serif;font-style:italic;
+  color:var(--gold);font-size:28px;letter-spacing:2px;
+}
+.nav-links{display:flex;gap:44px;list-style:none;}
+.nav-links a{
+  font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--brown);text-decoration:none;font-weight:400;
+  transition:color .3s;position:relative;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-5px;left:0;right:0;
+  height:1px;background:var(--gold);transform:scaleX(0);
+  transform-origin:left;transition:transform .35s;
+}
+.nav-links a:hover{color:var(--gold);}
+.nav-links a:hover::after{transform:scaleX(1);}
+.nav-cta{
+  font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;
+  background:var(--gold);color:var(--white);
+  padding:13px 30px;text-decoration:none;cursor:none;
+  transition:all .35s;box-shadow:0 4px 20px rgba(184,147,74,.3);
+  border:none;
+}
+.nav-cta:hover{background:var(--charcoal);box-shadow:0 6px 28px rgba(44,40,34,.25);}
+.ham{display:none;flex-direction:column;gap:6px;background:none;border:none;cursor:none;}
+.ham span{display:block;width:26px;height:1px;background:var(--charcoal);transition:.3s;}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;position:relative;
+  display:flex;align-items:center;overflow:hidden;
+  background:linear-gradient(135deg,var(--ivory) 0%,var(--cream) 40%,var(--parchment) 100%);
+}
+.hero-decor-circle{
+  position:absolute;right:-180px;top:-180px;
+  width:700px;height:700px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,170,106,.18) 0%,rgba(212,170,106,.04) 60%,transparent 100%);
+  pointer-events:none;
+}
+.hero-decor-circle2{
+  position:absolute;left:-100px;bottom:-200px;
+  width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,149,106,.10) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero-line{
+  position:absolute;left:72px;top:0;bottom:0;width:1px;
+  background:linear-gradient(to bottom,transparent,rgba(184,147,74,.25),transparent);
+  animation:lreveal 2s ease forwards;transform:scaleY(0);transform-origin:top;
+}
+@keyframes lreveal{to{transform:scaleY(1);}}
+
+.hero-inner{
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;max-width:1400px;margin:0 auto;
+  padding:0 72px;gap:80px;position:relative;z-index:2;width:100%;
+}
+.hero-text{}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:12px;
+  background:var(--gold-pale);border:1px solid rgba(184,147,74,.25);
+  padding:8px 20px;margin-bottom:36px;
+  font-size:10px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold);font-weight:500;
+  opacity:0;animation:fup 1s ease .4s forwards;
+}
+.hero-badge span{font-size:14px;}
+h1.hero-h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(54px,7vw,100px);font-weight:400;line-height:.92;
+  color:var(--charcoal);
+  opacity:0;animation:fup 1s ease .6s forwards;
+}
+h1.hero-h1 em{
+  font-style:italic;color:var(--gold);display:block;
+  font-size:clamp(60px,8vw,112px);
+}
+.hero-desc{
+  font-size:15px;line-height:1.9;color:var(--muted);font-weight:300;
+  max-width:440px;margin:28px 0 44px;
+  opacity:0;animation:fup 1s ease .8s forwards;
+}
+.hero-btns{
+  display:flex;gap:16px;flex-wrap:wrap;
+  opacity:0;animation:fup 1s ease 1s forwards;
+}
+.btn-gold{
+  font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;
+  background:var(--gold);color:var(--white);padding:18px 44px;
+  text-decoration:none;cursor:none;
+  transition:all .35s;box-shadow:0 6px 30px rgba(184,147,74,.35);
+  position:relative;overflow:hidden;
+}
+.btn-gold::before{
+  content:'';position:absolute;inset:0;
+  background:var(--charcoal);transform:translateX(-101%);
+  transition:transform .4s ease;
+}
+.btn-gold:hover::before{transform:translateX(0);}
+.btn-gold span{position:relative;z-index:1;}
+.btn-outline{
+  font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;
+  background:transparent;border:1.5px solid rgba(184,147,74,.5);
+  color:var(--gold);padding:18px 44px;
+  text-decoration:none;cursor:none;transition:all .35s;
+}
+.btn-outline:hover{background:var(--gold-pale);border-color:var(--gold);}
+.hero-trust{
+  display:flex;align-items:center;gap:20px;margin-top:40px;
+  opacity:0;animation:fup 1s ease 1.2s forwards;
+}
+.hero-stars{color:var(--gold);font-size:16px;letter-spacing:3px;}
+.hero-trust-text{font-size:12px;color:var(--muted);letter-spacing:1px;}
+.hero-trust-text strong{color:var(--charcoal);}
+
+.hero-image-col{
+  position:relative;
+  opacity:0;animation:fup 1.2s ease .5s forwards;
+}
+.hero-img-main{
+  width:100%;height:620px;object-fit:cover;object-position:center top;
+  box-shadow:0 30px 80px var(--shadow2);
+}
+.hero-img-float{
+  position:absolute;bottom:-36px;left:-44px;
+  width:200px;height:260px;object-fit:cover;
+  border:6px solid var(--ivory);
+  box-shadow:0 20px 50px var(--shadow2);
+}
+.hero-pill{
+  position:absolute;top:32px;right:-24px;
+  background:var(--white);padding:20px 24px;
+  box-shadow:0 12px 40px var(--shadow);
+  text-align:center;min-width:120px;
+}
+.hero-pill-num{
+  font-family:'Playfair Display',serif;font-size:42px;font-weight:400;
+  color:var(--gold);line-height:1;
+}
+.hero-pill-lbl{
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--muted);margin-top:4px;
+}
+
+@keyframes fup{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+
+/* ── MARQUEE ── */
+.mq{
+  overflow:hidden;background:var(--charcoal);
+  padding:18px 0;
+  border-top:1px solid rgba(184,147,74,.2);
+}
+.mq-track{
+  display:flex;width:max-content;
+  animation:mscroll 35s linear infinite;
+}
+.mq-item{
+  font-family:'Playfair Display',serif;font-size:15px;font-style:italic;font-weight:400;
+  letter-spacing:3px;color:var(--gold2);padding:0 52px;white-space:nowrap;
+}
+.mq-dot{font-style:normal;color:rgba(212,170,106,.4);}
+@keyframes mscroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ── ABOUT ── */
+.about{
+  padding:130px 72px;
+  background:linear-gradient(180deg,var(--ivory) 0%,var(--cream) 100%);
+  position:relative;
+}
+.about::before{
+  content:'SALON';
+  font-family:'Playfair Display',serif;
+  font-size:200px;font-weight:700;letter-spacing:10px;
+  color:rgba(184,147,74,.04);
+  position:absolute;left:40px;top:60px;
+  pointer-events:none;line-height:1;
+}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center;max-width:1300px;margin:0 auto;}
+.about-imgs{position:relative;}
+.ab-img1{width:75%;aspect-ratio:2/3;object-fit:cover;object-position:top;box-shadow:0 24px 70px var(--shadow2);}
+.ab-img2{
+  width:55%;aspect-ratio:3/4;object-fit:cover;
+  position:absolute;right:0;bottom:-48px;
+  border:8px solid var(--ivory);box-shadow:0 16px 50px var(--shadow2);
+}
+.ab-badge{
+  position:absolute;top:48px;right:-16px;
+  background:var(--gold);padding:28px 20px;text-align:center;z-index:5;
+  box-shadow:0 12px 36px rgba(184,147,74,.35);
+}
+.ab-badge-num{
+  font-family:'Playfair Display',serif;font-size:44px;font-weight:400;
+  color:var(--white);line-height:1;
+}
+.ab-badge-lbl{font-size:8px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:4px;}
+.about-content{}
+.sec-tag{
+  display:flex;align-items:center;gap:14px;
+  font-size:10px;letter-spacing:5px;text-transform:uppercase;
+  color:var(--gold);font-weight:500;margin-bottom:24px;
+}
+.sec-tag::before{content:'';width:36px;height:1px;background:var(--gold);}
+.about-content h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(40px,4vw,62px);font-weight:400;line-height:1.05;
+  color:var(--charcoal);margin-bottom:28px;
+}
+.about-content h2 em{font-style:italic;color:var(--gold);}
+.about-content p{font-size:14px;line-height:2;color:var(--muted);font-weight:300;margin-bottom:20px;}
+.about-stats{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;
+  margin-top:48px;border-top:1px solid var(--warm);padding-top:40px;
+}
+.astat{text-align:center;padding:0 20px;border-right:1px solid var(--warm);}
+.astat:last-child{border-right:none;}
+.astat-n{
+  font-family:'Playfair Display',serif;font-size:50px;font-weight:400;
+  color:var(--gold);line-height:1;
+}
+.astat-l{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-top:8px;}
+
+/* ── SERVICES ── */
+.services{
+  padding:130px 72px;
+  background:var(--parchment);
+  position:relative;overflow:hidden;
+}
+.services::after{
+  content:'';position:absolute;right:-200px;top:-200px;
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,170,106,.15) 0%,transparent 70%);
+  pointer-events:none;
+}
+.srv-head{text-align:center;max-width:640px;margin:0 auto 80px;}
+.srv-head h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(40px,4vw,68px);font-weight:400;line-height:1;
+  color:var(--charcoal);margin-top:16px;
+}
+.srv-head h2 em{font-style:italic;color:var(--gold);}
+.srv-head p{font-size:14px;line-height:2;color:var(--muted);margin-top:20px;}
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1300px;margin:0 auto;}
+.srv-card{
+  background:var(--white);padding:52px 40px;
+  border:1px solid rgba(184,147,74,.1);
+  position:relative;overflow:hidden;cursor:none;
+  transition:all .45s ease;
+  box-shadow:0 4px 20px var(--shadow);
+}
+.srv-card::before{
+  content:'';position:absolute;bottom:0;left:0;right:0;
+  height:3px;background:linear-gradient(90deg,var(--gold),var(--rosegold));
+  transform:scaleX(0);transform-origin:left;transition:transform .45s;
+}
+.srv-card:hover{transform:translateY(-6px);box-shadow:0 20px 60px var(--shadow2);}
+.srv-card:hover::before{transform:scaleX(1);}
+.srv-n{
+  font-family:'Playfair Display',serif;font-size:72px;font-weight:400;
+  color:rgba(184,147,74,.08);position:absolute;top:16px;right:24px;line-height:1;
+}
+.srv-icon{font-size:38px;margin-bottom:28px;display:block;}
+.srv-card h3{
+  font-family:'Playfair Display',serif;font-size:28px;font-weight:400;
+  color:var(--charcoal);margin-bottom:14px;
+}
+.srv-card p{font-size:13px;line-height:1.9;color:var(--muted);font-weight:300;}
+.srv-price{
+  margin-top:28px;padding-top:20px;border-top:1px solid var(--warm);
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--gold);font-weight:500;
+}
+
+/* ── GALLERY ── */
+.gallery{padding:130px 0;background:var(--ivory);}
+.gal-head{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  padding:0 72px;margin-bottom:56px;
+}
+.gal-head h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(40px,4vw,68px);font-weight:400;line-height:1;
+  color:var(--charcoal);
+}
+.gal-head h2 em{font-style:italic;color:var(--gold);}
+.gal-link{
+  font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--gold);text-decoration:none;cursor:none;
+  display:flex;align-items:center;gap:10px;transition:gap .3s;
+}
+.gal-link:hover{gap:18px;}
+.gal-link::after{content:'→';}
+.gal-scroll{
+  display:flex;gap:16px;overflow-x:auto;padding:0 72px 24px;
+  scrollbar-width:none;scroll-snap-type:x mandatory;
+}
+.gal-scroll::-webkit-scrollbar{display:none;}
+.gal-item{
+  flex:0 0 auto;scroll-snap-align:start;
+  position:relative;overflow:hidden;cursor:none;
+  border-radius:0;
+}
+.gal-item:nth-child(1){width:380px;height:520px;}
+.gal-item:nth-child(2){width:280px;height:520px;}
+.gal-item:nth-child(3){width:400px;height:520px;}
+.gal-item:nth-child(4){width:320px;height:520px;}
+.gal-item:nth-child(5){width:280px;height:520px;}
+.gal-item:nth-child(6){width:360px;height:520px;}
+.gal-item img{
+  width:100%;height:100%;object-fit:cover;object-position:top;
+  transition:transform .8s ease;
+  filter:saturate(.85);
+}
+.gal-item:hover img{transform:scale(1.07);filter:saturate(1);}
+.gal-ov{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(44,40,34,.65) 0%,transparent 55%);
+  opacity:0;transition:opacity .4s;
+}
+.gal-item:hover .gal-ov{opacity:1;}
+.gal-cap{
+  position:absolute;bottom:24px;left:20px;right:20px;
+  font-family:'Playfair Display',serif;font-size:20px;font-style:italic;
+  color:var(--white);transform:translateY(10px);opacity:0;transition:all .4s;
+}
+.gal-item:hover .gal-cap{transform:translateY(0);opacity:1;}
+
+/* ── REVIEWS ── */
+.reviews{padding:130px 72px;background:var(--charcoal);}
+.rev-head{text-align:center;margin-bottom:72px;}
+.rev-head h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(40px,4vw,68px);font-weight:400;
+  color:var(--ivory);margin-top:16px;
+}
+.rev-head h2 em{font-style:italic;color:var(--gold2);}
+.rating-hero{
+  font-family:'Playfair Display',serif;font-size:96px;font-weight:400;
+  color:var(--gold2);line-height:1;margin-bottom:8px;display:block;
+}
+.stars{color:var(--gold2);font-size:22px;letter-spacing:4px;}
+.rev-ct{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(184,148,98,.5);margin-top:6px;}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1300px;margin:0 auto;}
+.rev-card{
+  background:rgba(255,255,255,.04);padding:44px;
+  border:1px solid rgba(184,147,74,.12);
+  transition:all .4s;cursor:none;
+}
+.rev-card:hover{background:rgba(255,255,255,.07);border-color:rgba(184,147,74,.3);transform:translateY(-5px);}
+.rev-q{
+  font-family:'Playfair Display',serif;font-size:72px;
+  color:var(--gold2);opacity:.2;line-height:.5;margin-bottom:20px;display:block;
+}
+.rev-text{
+  font-family:'Playfair Display',serif;font-size:19px;font-style:italic;font-weight:300;
+  line-height:1.75;color:rgba(250,247,242,.75);margin-bottom:32px;
+}
+.rev-author{
+  display:flex;align-items:center;gap:16px;
+  border-top:1px solid rgba(184,147,74,.12);padding-top:24px;
+}
+.rev-av{
+  width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold),var(--rosegold));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:18px;color:var(--white);
+}
+.rev-name{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ivory);}
+.rev-stars-sm{font-size:12px;color:var(--gold2);margin-top:4px;}
+
+/* ── EXPERIENCE STRIP ── */
+.exp-strip{
+  background:linear-gradient(135deg,var(--gold) 0%,var(--rosegold) 100%);
+  padding:80px 72px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:2px;
+  max-width:100%;
+}
+.exp-item{
+  text-align:center;padding:40px 24px;
+  background:rgba(255,255,255,0);
+  border-right:1px solid rgba(255,255,255,.2);
+  transition:background .3s;
+}
+.exp-item:last-child{border-right:none;}
+.exp-item:hover{background:rgba(255,255,255,.08);}
+.exp-icon{font-size:32px;margin-bottom:16px;display:block;}
+.exp-num{
+  font-family:'Playfair Display',serif;font-size:48px;font-weight:400;
+  color:var(--white);line-height:1;
+}
+.exp-lbl{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:8px;}
+
+/* ── BOOKING ── */
+.booking{
+  padding:130px 72px;
+  background:linear-gradient(160deg,var(--cream) 0%,var(--parchment) 100%);
+  position:relative;overflow:hidden;
+}
+.booking::before{
+  content:'7';
+  font-family:'Playfair Display',serif;
+  font-size:400px;font-weight:700;
+  color:rgba(184,147,74,.05);
+  position:absolute;right:-40px;bottom:-60px;
+  line-height:1;pointer-events:none;
+}
+.bk-inner{max-width:900px;margin:0 auto;text-align:center;}
+.bk-inner h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(44px,5vw,80px);font-weight:400;line-height:.95;
+  color:var(--charcoal);margin-bottom:20px;
+}
+.bk-inner h2 em{font-style:italic;color:var(--gold);display:block;}
+.bk-inner p{font-size:14px;line-height:2;color:var(--muted);margin-bottom:52px;}
+.bk-form{
+  display:grid;grid-template-columns:1fr 1fr;gap:16px;
+  margin-bottom:16px;
+}
+.fg{text-align:left;}
+.fg label{
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--gold);display:block;margin-bottom:10px;font-weight:500;
+}
+.fg input,.fg select,.fg textarea{
+  width:100%;
+  background:var(--white);
+  border:1.5px solid rgba(184,147,74,.2);
+  color:var(--charcoal);padding:16px 20px;
+  font-family:'Jost',sans-serif;font-size:13px;font-weight:300;
+  outline:none;transition:border-color .3s,box-shadow .3s;
+  cursor:none;appearance:none;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--gold);
+  box-shadow:0 0 0 4px rgba(184,147,74,.08);
+}
+.fg textarea{resize:vertical;min-height:80px;}
+.fg select option{background:var(--white);color:var(--charcoal);}
+.fg-full{grid-column:1/-1;}
+.bk-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:32px;}
+
+/* ── CONTACT ── */
+.contact-bar{
+  background:var(--charcoal);padding:80px 72px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:40px;
+}
+.cb-item{text-align:center;}
+.cb-icon{font-size:30px;margin-bottom:18px;display:block;}
+.cb-title{
+  font-size:9px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold2);margin-bottom:12px;font-weight:500;
+}
+.cb-text{font-size:13px;line-height:1.9;color:rgba(250,247,242,.5);font-weight:300;}
+.cb-text a{color:rgba(250,247,242,.7);text-decoration:none;transition:color .3s;}
+.cb-text a:hover{color:var(--gold2);}
+
+/* ── FOOTER ── */
+footer{
+  background:#1C1A17;padding:80px 72px 36px;
+  border-top:1px solid rgba(184,147,74,.12);
+}
+.ft-top{
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:60px;padding-bottom:60px;
+  border-bottom:1px solid rgba(184,147,74,.1);
+}
+.ft-logo{
+  font-family:'Cinzel',serif;font-size:30px;letter-spacing:6px;
+  color:var(--gold2);text-transform:uppercase;display:block;margin-bottom:18px;
+}
+.ft-logo em{
+  font-family:'Playfair Display',serif;font-style:italic;color:var(--ivory);
+}
+.ft-brand p{font-size:13px;line-height:2;color:rgba(250,247,242,.35);max-width:260px;}
+.ft-col h4{
+  font-size:10px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold2);margin-bottom:24px;
+}
+.ft-col ul{list-style:none;}
+.ft-col ul li{margin-bottom:12px;}
+.ft-col ul li a{
+  font-size:13px;color:rgba(250,247,242,.35);
+  text-decoration:none;cursor:none;transition:color .3s;
+}
+.ft-col ul li a:hover{color:var(--gold2);}
+.ft-bot{
+  padding-top:32px;display:flex;justify-content:space-between;align-items:center;
+}
+.ft-bot p{font-size:12px;color:rgba(250,247,242,.2);}
+.ft-bot-links{display:flex;gap:28px;}
+.ft-bot-links a{font-size:12px;color:rgba(250,247,242,.2);text-decoration:none;cursor:none;transition:color .3s;}
+.ft-bot-links a:hover{color:var(--gold2);}
+
+/* ── SOCIAL FLOAT ── */
+.sf{position:fixed;right:24px;bottom:24px;z-index:990;display:flex;flex-direction:column;gap:12px;}
+.sfb{
+  width:54px;height:54px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  text-decoration:none;cursor:none;
+  transition:transform .3s,box-shadow .3s;
+  box-shadow:0 6px 24px rgba(0,0,0,.2);
+  position:relative;
+}
+.sfb:hover{transform:scale(1.15);}
+.sfb-wa{background:linear-gradient(135deg,#25D366,#128C7E);}
+.sfb-ig{background:linear-gradient(135deg,#E1306C,#C13584,#833AB4,#F77737);}
+.sfb svg{width:24px;height:24px;fill:#fff;}
+.sfb-tip{
+  position:absolute;right:64px;white-space:nowrap;
+  background:var(--charcoal);color:var(--ivory);
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  padding:8px 14px;border:1px solid rgba(184,147,74,.2);
+  opacity:0;transform:translateX(8px);
+  transition:all .3s;pointer-events:none;
+}
+.sfb:hover .sfb-tip{opacity:1;transform:translateX(0);}
+
+/* ── SCROLL ANIMS ── */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease;}
+.rvl{opacity:0;transform:translateX(-36px);transition:opacity .8s ease,transform .8s ease;}
+.rvr{opacity:0;transform:translateX(36px);transition:opacity .8s ease,transform .8s ease;}
+.rv.on,.rvl.on,.rvr.on{opacity:1;transform:none;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  .hero-inner{grid-template-columns:1fr;padding:120px 40px 80px;}
+  .hero-image-col{display:none;}
+  .about-grid{grid-template-columns:1fr;}
+  .srv-grid{grid-template-columns:1fr 1fr;}
+  .rev-grid{grid-template-columns:1fr;}
+  .exp-strip{grid-template-columns:1fr 1fr;}
+  .ft-top{grid-template-columns:1fr 1fr;}
+  .contact-bar{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  nav{padding:18px 24px;}
+  nav.scrolled{padding:14px 24px;}
+  .nav-links,.nav-cta{display:none;}
+  .ham{display:flex;}
+  .about{padding:80px 24px;}
+  .services{padding:80px 24px;}
+  .reviews{padding:80px 24px;}
+  .booking{padding:80px 24px;}
+  .contact-bar{padding:60px 24px;grid-template-columns:1fr;}
+  .gal-head{padding:0 24px;}
+  .gal-scroll{padding:0 24px 16px;}
+  .exp-strip{padding:60px 24px;grid-template-columns:1fr 1fr;}
+  footer{padding:60px 24px 28px;}
+  .ft-top{grid-template-columns:1fr;}
+  .ft-bot{flex-direction:column;gap:16px;text-align:center;}
+  .bk-form{grid-template-columns:1fr;}
+  .srv-grid{grid-template-columns:1fr;}
+  .bk-btns{flex-direction:column;align-items:center;}
+  .hero-btns{flex-direction:column;align-items:flex-start;}
+  .gal-head{flex-direction:column;align-items:flex-start;gap:20px;}
+}
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cur"></div>
+<div id="curR"></div>
+
+<!-- Social Float -->
+<div class="sf">
+  <a href="https://wa.me/61887252906?text=Hi%20Salon%207!%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" class="sfb sfb-wa" aria-label="WhatsApp">
+    <div class="sfb-tip">WhatsApp Us</div>
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <a href="https://instagram.com/salon7hairstudio" target="_blank" class="sfb sfb-ig" aria-label="Instagram">
+    <div class="sfb-tip">Follow Us</div>
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+  </a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">Salon <em>7</em></a>
+  <ul class="nav-links">
+    <li><a href="#about">Story</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#booking" class="nav-cta">Book Now</a>
+  <button class="ham" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-decor-circle"></div>
+  <div class="hero-decor-circle2"></div>
+  <div class="hero-line"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge"><span>✦</span> Mount Gambier · South Australia</div>
+      <h1 class="hero-h1">Your Hair,<em>Your Story.</em></h1>
+      <p class="hero-desc">Mount Gambier's most beloved hair studio. We colour, cut, and style with artistry that makes you feel extraordinary — every single visit.</p>
+      <div class="hero-btns">
+        <a href="#booking" class="btn-gold"><span>Book Your Visit</span></a>
+        <a href="#services" class="btn-outline">Explore Services</a>
+      </div>
+      <div class="hero-trust">
+        <span class="hero-stars">★★★★★</span>
+        <span class="hero-trust-text"><strong>4.7 / 5</strong> · 24 Google Reviews</span>
+      </div>
+    </div>
+    <div class="hero-image-col">
+      <img class="hero-img-main"
+        src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=85&fit=crop"
+        alt="Salon interior">
+      <img class="hero-img-float"
+        src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=85&fit=crop&crop=top"
+        alt="Hair styling">
+      <div class="hero-pill">
+        <div class="hero-pill-num">4.7</div>
+        <div class="hero-pill-lbl">★ Rated</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq">
+  <div class="mq-track">
+    <span class="mq-item">Hair Colouring <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Balayage <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Precision Cuts <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Bridal Styling <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Keratin Treatments <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Scalp Care <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Hair Extensions <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Colour Matching <span class="mq-dot">✦</span></span>
+    <span class="mq-item">4.7 ★ on Google <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Hair Colouring <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Balayage <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Precision Cuts <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Bridal Styling <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Keratin Treatments <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Scalp Care <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Hair Extensions <span class="mq-dot">✦</span></span>
+    <span class="mq-item">Colour Matching <span class="mq-dot">✦</span></span>
+    <span class="mq-item">4.7 ★ on Google <span class="mq-dot">✦</span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-imgs rvl">
+      <img class="ab-img1"
+        src="https://images.unsplash.com/photo-1595163153849-5e7ea0b1e374?w=700&q=85&fit=crop&crop=top"
+        alt="Hairdresser at work">
+      <img class="ab-img2"
+        src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=500&q=85&fit=crop&crop=top"
+        alt="Hair colour result">
+      <div class="ab-badge">
+        <div class="ab-badge-num">4.7</div>
+        <div class="ab-badge-lbl">★ Google</div>
+      </div>
+    </div>
+    <div class="about-content rvr">
+      <div class="sec-tag">Our Story</div>
+      <h2>Where Art<br>Meets <em>Beauty</em></h2>
+      <p>Nestled in the heart of Mount Gambier at 20 Ferrers Street, Salon 7 Hair Studio is more than a hair salon — it's a sanctuary where creativity and care come together.</p>
+      <p>Our talented team, including the wonderful Caroline and Lili, bring genuine warmth and technical mastery to every appointment. Whether you're preparing for a milestone occasion or simply treating yourself, we create a space where you feel heard, pampered, and transformed.</p>
+      <p>Clients travel from across South Australia for our signature colour work — from perfectly matched all-overs to sun-kissed balayage and vibrant fashion colours.</p>
+      <div class="about-stats">
+        <div class="astat">
+          <div class="astat-n">24+</div>
+          <div class="astat-l">Reviews</div>
+        </div>
+        <div class="astat">
+          <div class="astat-n">4.7</div>
+          <div class="astat-l">Star Rating</div>
+        </div>
+        <div class="astat">
+          <div class="astat-n">∞</div>
+          <div class="astat-l">Happy Clients</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="srv-head rv">
+    <div class="sec-tag" style="justify-content:center">What We Offer</div>
+    <h2>Our Premium <em>Services</em></h2>
+    <p>Every service is delivered with precision, passion, and a personal touch that keeps our clients coming back.</p>
+  </div>
+  <div class="srv-grid">
+    <div class="srv-card rv">
+      <span class="srv-n">01</span>
+      <span class="srv-icon">🎨</span>
+      <h3>Colour & Highlights</h3>
+      <p>From lived-in balayage to bold fashion tones — our colourists match, enhance and elevate your shade with precision and artistry.</p>
+      <div class="srv-price">From $80 · Consultation Available</div>
+    </div>
+    <div class="srv-card rv" style="transition-delay:.1s">
+      <span class="srv-n">02</span>
+      <span class="srv-icon">✂️</span>
+      <h3>Precision Cuts</h3>
+      <p>A great cut changes everything. Our stylists craft shapes that flatter your face and move beautifully every day.</p>
+      <div class="srv-price">From $55 · All Lengths</div>
+    </div>
+    <div class="srv-card rv" style="transition-delay:.2s">
+      <span class="srv-n">03</span>
+      <span class="srv-icon">💍</span>
+      <h3>Bridal Styling</h3>
+      <p>Your wedding day deserves the extraordinary. We create breathtaking bridal looks that photograph beautifully.</p>
+      <div class="srv-price">From $120 · Trial Included</div>
+    </div>
+    <div class="srv-card rv" style="transition-delay:.3s">
+      <span class="srv-n">04</span>
+      <span class="srv-icon">🌿</span>
+      <h3>Keratin Treatments</h3>
+      <p>Transform frizzy, unruly hair into silky, glossy locks. Professional keratin results that last months.</p>
+      <div class="srv-price">From $180 · All Hair Types</div>
+    </div>
+    <div class="srv-card rv" style="transition-delay:.4s">
+      <span class="srv-n">05</span>
+      <span class="srv-icon">⚗️</span>
+      <h3>Scalp Treatments</h3>
+      <p>A healthy scalp is the foundation of beautiful hair. Nourishing treatments for dryness and sensitivity.</p>
+      <div class="srv-price">From $45 · 45 Minutes</div>
+    </div>
+    <div class="srv-card rv" style="transition-delay:.5s">
+      <span class="srv-n">06</span>
+      <span class="srv-icon">✨</span>
+      <h3>Hair Extensions</h3>
+      <p>Add instant length and volume with our premium extensions — natural-looking and expertly applied.</p>
+      <div class="srv-price">From $200 · Consult Required</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="gal-head rv">
+    <div>
+      <div class="sec-tag">Our Work</div>
+      <h2>The <em>Gallery</em></h2>
+    </div>
+    <a href="https://instagram.com/salon7hairstudio" target="_blank" class="gal-link">View on Instagram</a>
+  </div>
+  <div class="gal-scroll">
+    <div class="gal-item">
+      <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600&q=85&fit=crop&crop=top" alt="Balayage colour">
+      <div class="gal-ov"></div><div class="gal-cap">Sun-Kissed Balayage</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=85&fit=crop&crop=top" alt="Bridal styling">
+      <div class="gal-ov"></div><div class="gal-cap">Bridal Elegance</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=600&q=85&fit=crop&crop=top" alt="Colour transformation">
+      <div class="gal-ov"></div><div class="gal-cap">Colour Transformation</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=550&q=85&fit=crop&crop=top" alt="Styling session">
+      <div class="gal-ov"></div><div class="gal-cap">Styled to Perfection</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=480&q=85&fit=crop&crop=top" alt="Hair treatment">
+      <div class="gal-ov"></div><div class="gal-cap">Glossy Treatment</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=520&q=85&fit=crop&crop=top" alt="Highlights result">
+      <div class="gal-ov"></div><div class="gal-cap">Golden Highlights</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="rev-head rv">
+    <div class="sec-tag" style="justify-content:center;color:var(--gold2)">
+      <span style="background:var(--gold2)"></span>Client Love
+    </div>
+    <span class="rating-hero">4.7</span>
+    <div class="stars">★★★★★</div>
+    <div class="rev-ct">24 Verified Google Reviews</div>
+    <h2 style="margin-top:16px">What They're <em>Saying</em></h2>
+  </div>
+  <div class="rev-grid">
+    <div class="rev-card rv">
+      <span class="rev-q">"</span>
+      <p class="rev-text">Add a fabulous lady do my hair for my son's wedding — I think her name was Caroline. What an absolute delight. I will definitely be going back.</p>
+      <div class="rev-author">
+        <div class="rev-av">M</div>
+        <div>
+          <div class="rev-name">Margaret Bell</div>
+          <div class="rev-stars-sm">★★★★★ · Local Guide · 26 Reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-card rv" style="transition-delay:.15s">
+      <span class="rev-q">"</span>
+      <p class="rev-text">Looking for a hairdresser whilst travelling. Staff are super friendly and service was great. They matched my hair colour perfectly. I would highly recommend.</p>
+      <div class="rev-author">
+        <div class="rev-av">R</div>
+        <div>
+          <div class="rev-name">Robyn Andrews</div>
+          <div class="rev-stars-sm">★★★★★ · 11 Reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-card rv" style="transition-delay:.3s">
+      <span class="rev-q">"</span>
+      <p class="rev-text">I loved getting my hair done by Lili — feeling healthy and lighter! Felt so happy and comfortable. Absolutely wonderful — staff are just gorgeous. Will be back!</p>
+      <div class="rev-author">
+        <div class="rev-av">J</div>
+        <div>
+          <div class="rev-name">Jerri Lee Cooper</div>
+          <div class="rev-stars-sm">★★★★★ · 4 Reviews</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE STRIP -->
+<div class="exp-strip">
+  <div class="exp-item">
+    <span class="exp-icon">✨</span>
+    <div class="exp-num">24+</div>
+    <div class="exp-lbl">5-Star Reviews</div>
+  </div>
+  <div class="exp-item">
+    <span class="exp-icon">🎨</span>
+    <div class="exp-num">100%</div>
+    <div class="exp-lbl">Colour Matched</div>
+  </div>
+  <div class="exp-item">
+    <span class="exp-icon">💍</span>
+    <div class="exp-num">50+</div>
+    <div class="exp-lbl">Brides Styled</div>
+  </div>
+  <div class="exp-item">
+    <span class="exp-icon">🌿</span>
+    <div class="exp-num">10+</div>
+    <div class="exp-lbl">Years Experience</div>
+  </div>
+</div>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="bk-inner">
+    <div class="sec-tag" style="justify-content:center">Reserve Your Chair</div>
+    <h2 class="rv">Ready for Your<br><em>Transformation?</em></h2>
+    <p class="rv">Fill in your details and we'll confirm your appointment via WhatsApp instantly. Or simply call us — we'd love to hear from you.</p>
+    <div class="bk-form rv">
+      <div class="fg">
+        <label>Your Name</label>
+        <input type="text" id="bk-name" placeholder="Full Name">
+      </div>
+      <div class="fg">
+        <label>Phone / Email</label>
+        <input type="text" id="bk-contact" placeholder="Contact Details">
+      </div>
+      <div class="fg">
+        <label>Select Service</label>
+        <select id="bk-service">
+          <option value="">Choose a Service</option>
+          <option>Hair Colour</option>
+          <option>Precision Cut</option>
+          <option>Balayage / Highlights</option>
+          <option>Bridal Styling</option>
+          <option>Keratin Treatment</option>
+          <option>Scalp Treatment</option>
+          <option>Hair Extensions</option>
+          <option>Full Transformation Package</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Preferred Date</label>
+        <input type="date" id="bk-date">
+      </div>
+      <div class="fg fg-full">
+        <label>Any Special Requests?</label>
+        <textarea id="bk-note" placeholder="Tell us anything helpful about your hair or desired look..."></textarea>
+      </div>
+    </div>
+    <div class="bk-btns rv">
+      <a id="bk-wa" href="#" class="btn-gold" onclick="sendWA(event)"><span>📲 Book via WhatsApp</span></a>
+      <a href="tel:+61887252906" class="btn-outline">📞 Call Us Directly</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT BAR -->
+<div class="contact-bar" id="contact">
+  <div class="cb-item rv">
+    <span class="cb-icon">📍</span>
+    <div class="cb-title">Location</div>
+    <div class="cb-text">20 Ferrers Street<br>Mount Gambier SA 5290<br><a href="https://maps.google.com/?q=20+Ferrers+St+Mount+Gambier+SA+5290" target="_blank">Open in Maps →</a></div>
+  </div>
+  <div class="cb-item rv" style="transition-delay:.1s">
+    <span class="cb-icon">🕐</span>
+    <div class="cb-title">Opening Hours</div>
+    <div class="cb-text">Tue – Fri: 8:30am – 5:30pm<br>Saturday: 8:30am – 4:00pm<br>Mon & Sun: Closed</div>
+  </div>
+  <div class="cb-item rv" style="transition-delay:.2s">
+    <span class="cb-icon">📞</span>
+    <div class="cb-title">Call or Message</div>
+    <div class="cb-text"><a href="tel:+61887252906">+61 8 8725 2906</a><br><a href="https://wa.me/61887252906" target="_blank">WhatsApp Chat</a></div>
+  </div>
+  <div class="cb-item rv" style="transition-delay:.3s">
+    <span class="cb-icon">📸</span>
+    <div class="cb-title">Follow Our Work</div>
+    <div class="cb-text"><a href="https://instagram.com/salon7hairstudio" target="_blank">Instagram</a><br><a href="https://www.google.com/maps/search/Salon+7+Hair+Studio+Mount+Gambier" target="_blank">Leave a Review</a></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <span class="ft-logo">Salon <em>7</em></span>
+      <p>Mount Gambier's most beloved hair studio. Where every client leaves feeling beautiful, confident, and truly themselves.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Hair Colour</a></li>
+        <li><a href="#services">Precision Cuts</a></li>
+        <li><a href="#services">Balayage</a></li>
+        <li><a href="#services">Bridal Styling</a></li>
+        <li><a href="#services">Keratin Treatment</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#contact">Find Us</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="tel:+61887252906">+61 8 8725 2906</a></li>
+        <li><a href="https://wa.me/61887252906" target="_blank">WhatsApp</a></li>
+        <li><a href="https://instagram.com/salon7hairstudio" target="_blank">Instagram</a></li>
+        <li><a href="https://maps.google.com/?q=20+Ferrers+St+Mount+Gambier+SA+5290" target="_blank">Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>© 2025 Salon 7 Hair Studio · 20 Ferrers St, Mount Gambier SA 5290 · All rights reserved.</p>
+    <div class="ft-bot-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#booking">Book Now</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── CURSOR ──
+const cur = document.getElementById('cur');
+const curR = document.getElementById('curR');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+(function tick(){
+  cur.style.cssText=`left:${mx}px;top:${my}px;`;
+  rx+=(mx-rx)*.13; ry+=(my-ry)*.13;
+  curR.style.cssText=`left:${rx}px;top:${ry}px;`;
+  requestAnimationFrame(tick);
+})();
+document.querySelectorAll('a,button,.srv-card,.gal-item,input,select,textarea').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.classList.add('hov');curR.classList.add('hov');});
+  el.addEventListener('mouseleave',()=>{cur.classList.remove('hov');curR.classList.remove('hov');});
+});
+
+// ── NAV SCROLL ──
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60),{passive:true});
+
+// ── SMOOTH SCROLL ──
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const t=document.querySelector(a.getAttribute('href'));
+  if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}
+}));
+
+// ── SCROLL REVEAL ──
+const revEls=document.querySelectorAll('.rv,.rvl,.rvr');
+const ro=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on');}),{threshold:.1});
+revEls.forEach(el=>ro.observe(el));
+
+// ── WHATSAPP BOOKING ──
+function sendWA(e){
+  e.preventDefault();
+  const name=document.getElementById('bk-name').value.trim()||'Not provided';
+  const contact=document.getElementById('bk-contact').value.trim()||'Not provided';
+  const service=document.getElementById('bk-service').value||'Not selected';
+  const date=document.getElementById('bk-date').value||'Flexible';
+  const note=document.getElementById('bk-note').value.trim()||'None';
+  const msg=`Hi Salon 7! 👋 I'd like to book an appointment.\n\n📋 *Booking Details*\n👤 Name: ${name}\n📞 Contact: ${contact}\n✂️ Service: ${service}\n📅 Date: ${date}\n💬 Notes: ${note}\n\nPlease confirm my appointment. Thank you!`;
+  window.open(`https://wa.me/61887252906?text=${encodeURIComponent(msg)}`,'_blank');
+}
+
+// ── SET MIN DATE TO TODAY ──
+const dateInput=document.getElementById('bk-date');
+if(dateInput){const t=new Date();dateInput.min=t.toISOString().split('T')[0];}
+</script>
+</body>
+</html>
